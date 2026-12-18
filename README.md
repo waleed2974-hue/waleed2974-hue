@@ -146,9 +146,6 @@ Dark-mode brand-identity portfolio with case-study reader, creative lab bento gr
 
 <img src="https://streak-stats.demolab.com?user=waleed2974-hue&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=waleed2974-hue&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 
 </div>
 
@@ -158,11 +155,12 @@ Dark-mode brand-identity portfolio with case-study reader, creative lab bento gr
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/syed-waleed-shah-bb3140241/"><img src="https://img.shields.io/badge/LinkedIn-Syed%20Waleed%20Shah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/waleed2974-hue"><img src="https://img.shields.io/badge/GitHub-waleed2974--hue-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
 
-💬 **Open to freelance work, collaborations and interesting ideas** — reach out through any of my repos!
+💬 **Open to freelance work, collaborations and interesting ideas** — reach out on LinkedIn!
 
 </div>
 
